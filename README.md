@@ -89,6 +89,8 @@ dsh plugin --profile desktop add github:Kelsonz/dsh-status-pet
 
 也可以 DSH → 设置 → **插件** → **添加插件（本地目录）**，选择克隆下来的目录；或在 DSH 的 Plugins 页面添加 `github:Kelsonz/dsh-status-pet`。安装后自动启用。
 
+要求：DeepSeek Harness `0.3.0-rc.4` 或更新版本，Web UI。
+
 ## 实现说明与限制
 
 - 运行状态依赖内置标记 `[data-chat-running="true"]` 和 `runningContent` 类名 token（CSS Modules 的 hash 不固定，所以用 `[class*="runningContent"]`）。外加 `[data-chat-running="true"] > :last-child::after` 的兜底。
@@ -100,7 +102,7 @@ dsh plugin --profile desktop add github:Kelsonz/dsh-status-pet
 
 ## 隐私与安全
 
-纯前端装饰：不联网、不读文件或会话日志、无遥测、无 Host 注册。见 [SECURITY.md](./SECURITY.md)。
+纯前端：不联网、不读会话日志、无遥测、无 Host 注册。只有你在设置里主动选择自定义图片时，浏览器才读取那张本地图片并存入此浏览器的 localStorage。见 [SECURITY.md](./SECURITY.md)。
 
 ## 开发
 
