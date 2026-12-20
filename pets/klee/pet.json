@@ -1,0 +1,12 @@
+{
+  "name": { "zh": "可莉", "en": "Klee" },
+  "states": {
+    "running": "klee-running.gif",
+    "done": "klee-done.gif"
+  },
+  "credit": "Running: Tenor · Running Klee Pixelated Impact. Done: Codex Anime Pets (chenxin-dlut) — Klee pixel spritesheet wave frames.",
+  "sources": [
+    "https://tenor.com/view/running-klee-pixelated-impact-genshin-impact-klee-happy-klee-gif-12623999179863929764",
+    "https://github.com/chenxin-dlut/codex-anime-pets/tree/main/pets/klee"
+  ]
+}

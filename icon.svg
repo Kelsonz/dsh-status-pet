@@ -1,0 +1,11 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- A tiny red hat, gold clover and pale face: Klee's silhouette at icon size. -->
+  <rect width="36" height="36" rx="8" fill="#fff2df"/>
+  <path d="M5.5 17.5c1.2-6 5.2-9.5 12.5-9.5s11.3 3.5 12.5 9.5l-1.5 1.5c-3.2-2.5-6.6-3.5-11-3.5s-7.8 1-11 3.5l-1.5-1.5Z" fill="#d33b28"/>
+  <path d="M8.5 19.5h19l-2 3h-15l-2-3Z" fill="#9e2419"/>
+  <path d="M18 11.8c1.2 0 2.1.9 2.1 2.1 0 .4-.1.8-.3 1.1.3-.2.7-.3 1.1-.3a2.1 2.1 0 1 1-2.9 2.9 2.1 2.1 0 1 1-2.9-2.9c.4 0 .8.1 1.1.3a2.1 2.1 0 0 1 .3-1.1c0-1.2.3-2.1 1.5-2.1Z" fill="#ffd35c"/>
+  <ellipse cx="18" cy="27.5" rx="7.5" ry="5.2" fill="#ffe1b8"/>
+  <circle cx="14.2" cy="26.2" r="1.2" fill="#5b2a15"/>
+  <circle cx="21.8" cy="26.2" r="1.2" fill="#5b2a15"/>
+  <path d="M15.5 29.3c1.5 1.2 3.5 1.2 5 0" stroke="#a05a2c" stroke-width="1.1" stroke-linecap="round"/>
+</svg>

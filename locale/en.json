@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Status pet",
+    "description": "Adds a pixel pet to the running-status row and a done-state image after a completed Turn. A dedicated Settings → Status pet page previews both states, lets you pick a pet pack, or upload a custom image."
+  }
+}

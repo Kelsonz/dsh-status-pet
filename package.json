@@ -1,0 +1,68 @@
+{
+  "name": "@local/dsh-status-pet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A tiny pixel pet that runs after DeepSeek Harness's \"Deep diving ...\" status row and shows a done-state image after a completed Turn. Pet packs live in pets/ and can be extended.",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE",
+    "scripts",
+    "pets",
+    "assets/icon-180.png",
+    "screenshots.json",
+    "assets/screenshot-running.png",
+    "assets/screenshot-done.png"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
+  },
+  "scripts": {
+    "build:pets": "node scripts/build-pets.mjs",
+    "check": "node --check index.js && node --check client.js && node scripts/check.mjs"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "klee",
+    "pixel",
+    "pet"
+  ],
+  "license": "MIT",
+  "author": "Kelsonz",
+  "engines": {
+    "dsh": ">=0.3.0-rc.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kelsonz/dsh-status-pet.git"
+  },
+  "homepage": "https://github.com/Kelsonz/dsh-status-pet#readme",
+  "bugs": {
+    "url": "https://github.com/Kelsonz/dsh-status-pet/issues"
+  }
+}

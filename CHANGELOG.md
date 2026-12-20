@@ -1,0 +1,20 @@
+# Changelog
+
+## 0.1.0 — 2026-12-20
+
+首个公开版本。
+
+### 功能
+
+- 在「深度求索中，用时 …」状态行末尾显示 16×16 的像素桌宠；默认形象为可莉 GIF（7 帧跑步循环、透明底）。
+- 在完成的 Turn 操作行末尾（用量、时间后面）显示完成状态形象；可莉的完成图是一张 4 帧挥手 GIF（Codex Anime Pets）。
+- 形象包目录 `pets/<id>/pet.json`，支持 `running` / `done` 两个状态的图片；`scripts/build-pets.mjs` 把全部形象内嵌进 `client.js`。
+- 独立的 **设置 → 状态桌宠** 页面：运行中 / 完成后两张卡片，各有实时预览、形象包选择、上传自定义图片（≤ 1 MiB，存浏览器 localStorage）和「恢复形象包」。
+- 多个形象时，点击桌宠区域可在该状态的形象间循环切换。
+- 提供 `scripts/add-pet.mjs <id> "<名字>" <running> [done]` 快速添加形象包。
+- 图片以 data URL 内嵌，不新增请求。
+
+### 验证
+
+- 在 DeepSeek Harness 0.3.0-rc.4 中确认状态行显示桌宠，Turn 结束后随状态行消失。
+- 离线检查：`node --check index.js && node --check client.js && node scripts/check.mjs`。
