@@ -17,11 +17,12 @@ artwork, and are **not** covered by the MIT License:
   from the artwork above or screenshots containing it.
 
 Those assets are unofficial, non-commercial fan creations. Codex Anime Pets'
-notice permits its fan assets for personal, non-commercial use; the Tenor
-emote's rights remain with its creator. Genshin Impact, Klee and all related
-names, characters and trademarks belong to HoYoverse and their respective
-owners. This project is not affiliated with, sponsored by, or endorsed by any
-rights holder.
+notice shares its fan assets for personal, non-commercial use as Codex desktop
+pets; this repository is not affiliated with that project. The Tenor emote's
+rights remain with its creator. Genshin Impact, Klee and all related names,
+characters and trademarks belong to HoYoverse and their respective owners.
+This project is not affiliated with, sponsored by, or endorsed by any rights
+holder.
 
 If you are a rights holder and want an asset removed, please open an issue.
 The MIT license applies to the plugin's own code and documentation only.
