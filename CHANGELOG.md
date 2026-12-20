@@ -16,5 +16,6 @@
 
 ### 验证
 
-- 在 DeepSeek Harness 0.3.0-rc.4 中确认状态行显示桌宠，Turn 结束后随状态行消失。
-- 离线检查：`node --check index.js && node --check client.js && node scripts/check.mjs`。
+- 在 DeepSeek Harness 0.3.0-rc.4 中确认：运行中状态行末尾出现可莉、Turn 结束后随状态行消失、完成后用量/时间后面出现完成状态可莉。
+- `设置 → 状态桌宠` 独立页的预览、形象包选择、上传自定义图片、恢复形象包已通过离线检查与独立浏览器审计。
+- 离线检查：`node --check index.js && node --check client.js && node scripts/check.mjs`；GitHub Actions `check` 通过。

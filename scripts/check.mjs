@@ -24,7 +24,7 @@ check(typeof pkg.scripts?.['build:pets'] === 'string', 'package.json: missing bu
 for (const [sub, target] of Object.entries(pkg.exports ?? {})) {
   check(existsSync(resolve(root, target.replace('*', 'en'))), `package.json: export ${sub} target is missing`)
 }
-for (const file of ['index.js', 'client.js', 'cordis.patch.yml', 'locale/zh.json', 'locale/en.json', 'icon.svg', 'README.md', 'LICENSE', 'CHANGELOG.md', 'SECURITY.md', 'scripts/check.mjs', 'scripts/build-pets.mjs', 'scripts/add-pet.mjs', 'pets/klee/pet.json', 'pets/klee/klee-running.gif', 'pets/klee/klee-done.gif', 'assets/icon-180.png']) {
+for (const file of ['index.js', 'client.js', 'cordis.patch.yml', 'locale/zh.json', 'locale/en.json', 'icon.svg', 'README.md', 'LICENSE', 'NOTICE.md', 'CHANGELOG.md', 'SECURITY.md', 'scripts/check.mjs', 'scripts/build-pets.mjs', 'scripts/add-pet.mjs', 'pets/klee/pet.json', 'pets/klee/klee-running.gif', 'pets/klee/klee-done.gif', 'assets/icon-180.png']) {
   check(existsSync(resolve(root, file)), `missing file: ${file}`)
 }
 
@@ -269,6 +269,12 @@ globalThis.Element = FakeElement
 const click = listeners.get('click')
 click({ target: runTarget, clientX: 90, clientY: 14 })
 check(internals.picks.running === 'klee', 'client.js: clicking the running pet must cycle the running pick')
+click({ target: runTarget, clientX: 80, clientY: 14 })
+check(internals.picks.running === 'klee', 'client.js: clicking 20px from the right edge must not switch pets')
+click({ target: runTarget, clientX: 85, clientY: 14 })
+check(internals.picks.running === 'test-second', 'client.js: clicking inside the 16px pet area must switch pets')
+click({ target: runTarget, clientX: 90, clientY: 14 })
+check(internals.picks.running === 'klee', 'client.js: clicking the running pet must cycle the running pick (again)')
 check(internals.picks.done === 'klee', 'client.js: clicking the running pet must not change done')
 click({ target: runTarget, clientX: 10, clientY: 14 })
 check(internals.picks.running === 'klee', 'client.js: clicking the running text must not switch pets')

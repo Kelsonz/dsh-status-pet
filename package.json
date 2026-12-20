@@ -25,7 +25,8 @@
     "assets/icon-180.png",
     "screenshots.json",
     "assets/screenshot-running.png",
-    "assets/screenshot-done.png"
+    "assets/screenshot-done.png",
+    "NOTICE.md"
   ],
   "dsh": {
     "bundle": {

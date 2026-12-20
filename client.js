@@ -60,7 +60,7 @@ window.__ModuleLoader__.load({
       sourceCustom: '当前使用自定义图片',
       chooseImage: '选择自定义图片',
       restorePack: '恢复形象包',
-      sectionNote: '设置保存在此浏览器。点击桌宠也可以快速切换该状态的形象；自定义图片最大 1 MiB。',
+      sectionNote: '设置保存在此浏览器；有多个形象包时，点击桌宠也可以切换该状态的形象；自定义图片最大 1 MiB。',
       imageType: '请选择 GIF、WebP、PNG 或 JPEG 图片',
       imageSize: '图片不能超过 1 MiB',
       imageRead: '读取图片失败',
@@ -80,7 +80,7 @@ window.__ModuleLoader__.load({
       sourceCustom: 'Using a custom image',
       chooseImage: 'Choose custom image',
       restorePack: 'Use pack image',
-      sectionNote: 'Settings live in this browser. Clicking a pet also cycles that state’s image; custom images are limited to 1 MiB.',
+      sectionNote: 'Settings live in this browser. With more than one pet pack, clicking a pet also cycles that state’s image; custom images are limited to 1 MiB.',
       imageType: 'Choose a GIF, WebP, PNG or JPEG image',
       imageSize: 'The image must be 1 MiB or smaller',
       imageRead: 'Could not read the image',
@@ -601,7 +601,7 @@ window.__ModuleLoader__.load({
             }
             if (content === null || state === null) return
             const rect = content.getBoundingClientRect()
-            if (event.clientX < rect.right - PET_SIZE - 10) return
+            if (event.clientX < rect.right - PET_SIZE - 2) return
             if (event.clientY < rect.top || event.clientY > rect.bottom) return
             cyclePick(state)
           }

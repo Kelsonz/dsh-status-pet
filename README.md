@@ -2,9 +2,9 @@
 
 [![check](https://github.com/Kelsonz/dsh-status-pet/actions/workflows/check.yml/badge.svg)](https://github.com/Kelsonz/dsh-status-pet/actions/workflows/check.yml)
 
-给 DeepSeek Harness 对话里的「深度求索中，用时 …」状态行末尾加一只 **16×16 的像素桌宠**；Turn 完成后，在这一轮的操作行末尾（用量、时间后面）再显示它的**完成状态形象**。默认是可莉；**形象包放在 `pets/` 目录里，可以继续扩充其他角色**。点一下桌宠就能切换到下一个形象。
+给 DeepSeek Harness 对话里的「深度求索中，用时 …」状态行末尾加一只 **16×16 的像素桌宠**；Turn 完成后，在这一轮的操作行末尾（用量、时间后面）再显示它的**完成状态形象**。默认是可莉；**形象包放在 `pets/` 目录里，可以继续扩充其他角色**。有多个形象包时，点一下桌宠就能切换到该状态的下一个形象。
 
-A standalone DeepSeek Harness Web UI plugin that appends a tiny 16×16 pixel pet after the blue "Deep diving for …" running-status row — and a done-state image after the completed Turn's usage/time. Pet packs live in `pets/` and can be extended; click the pet to cycle through the available characters.
+A standalone DeepSeek Harness Web UI plugin that appends a tiny 16×16 pixel pet after the blue "Deep diving for …" running-status row — and a done-state image after the completed Turn's usage/time. Pet packs live in `pets/` and can be extended; with more than one pack, click the pet to cycle through its state’s images.
 
 ## 截图
 
@@ -23,7 +23,7 @@ A standalone DeepSeek Harness Web UI plugin that appends a tiny 16×16 pixel pet
 - 每个状态可以单独配图（GIF / WebP / PNG / JPEG，≤ 1 MiB）。
 - 形象包没有配 `done` 时，运行中的图也会用于完成状态。
 - 纯 CSS：`::after` 挂在状态行的 running-content 容器 / 完成操作行的 endInfo 容器末尾，不往 React 的 DOM 里插节点，不受每秒计时重渲染影响。
-- 在 **设置 → 状态桌宠** 里分别选择运行中、完成后的形象并查看预览；也可以给每个状态上传自定义图片。点桌宠那 **16 px 区域**也能快速切换对应状态。点击状态文字、用量、时间本身不会切换。
+- 在 **设置 → 状态桌宠** 里分别选择运行中、完成后的形象并查看预览；也可以给每个状态上传自定义图片。有多个形象包时，点桌宠那 **16 px 区域**也能快速切换对应状态；点击状态文字、用量、时间本身不会切换。
 - 图片都以 data URL 内嵌在 `client.js` 中，不联网、不读会话数据、不注册 Host 服务或路由。
 
 ## 设置
@@ -35,7 +35,7 @@ A standalone DeepSeek Harness Web UI plugin that appends a tiny 16×16 pixel pet
 - **选择自定义图片**：从本机选 GIF / WebP / PNG / JPEG（≤ 1 MiB），只替换该状态，保存在本浏览器 localStorage（`dsh.status-pet.custom.v1`）
 - **恢复形象包**：删除该状态的自定义图片，回到所选形象包
 
-两个状态互相独立、修改立即生效；点桌宠那 16px 区域仍可快速切换对应状态，设置页也会同步。形象包选择保存在 `dsh.status-pet.running.v1` / `dsh.status-pet.done.v1`；旧版本的单选值 `dsh.status-pet.selected.v1` 只作为运行中形象的初始回退值。
+两个状态互相独立、修改立即生效；有多个形象包时，点桌宠那 16px 区域仍可快速切换对应状态，设置页也会同步。形象包选择保存在 `dsh.status-pet.running.v1` / `dsh.status-pet.done.v1`；旧版本的单选值 `dsh.status-pet.selected.v1` 只作为运行中形象的初始回退值。
 
 ## 增加一个形象
 
@@ -114,4 +114,4 @@ node scripts/check.mjs
 
 ## 许可
 
-[MIT](./LICENSE) © 2026 Kelsonz
+插件**源代码与文档**采用 [MIT](./LICENSE) © 2026 Kelsonz。可莉像素素材（来自 Tenor / Codex Anime Pets 的同人二创）以及 `icon.svg`、`assets/icon-180.png`、含该素材的截图**不在 MIT 授权范围内**，仅作个人非商业使用；详见 [NOTICE.md](./NOTICE.md)。
