@@ -1,12 +1,16 @@
 {
-  "name": { "zh": "可莉", "en": "Klee" },
+  "name": {
+    "zh": "可莉",
+    "en": "Klee"
+  },
   "states": {
     "running": "klee-running.gif",
     "done": "klee-done.gif"
   },
-  "credit": "Running: Tenor · Running Klee Pixelated Impact. Done: Codex Anime Pets (chenxin-dlut) — Klee pixel spritesheet wave frames.",
+  "credit": "Running: Tenor · Running Klee Pixelated Impact. Done: pixel-art adaptation of the official Genshin Impact emoji “Klee — 好耶” (Paimon's Paintings), via the mihoyoemoji archive.",
   "sources": [
     "https://tenor.com/view/running-klee-pixelated-impact-genshin-impact-klee-happy-klee-gif-12623999179863929764",
-    "https://github.com/chenxin-dlut/codex-anime-pets/tree/main/pets/klee"
+    "https://github.com/zkz098/mihoyoemoji",
+    "https://cdn.jsdelivr.net/npm/mihoyoemoji@2.0.0/png/%E5%8F%AF%E8%8E%89/%E5%8F%AF%E8%8E%89-%E5%A5%BD%E8%80%B6.png"
   ]
 }

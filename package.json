@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-status-pet",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "type": "module",
   "description": "A tiny pixel pet that runs after DeepSeek Harness's \"Deep diving ...\" status row and shows a done-state image after a completed Turn. Pet packs live in pets/ and can be extended.",

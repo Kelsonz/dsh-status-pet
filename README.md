@@ -75,9 +75,9 @@ node scripts/add-pet.mjs nahida "纳西妲" ~/Downloads/nahida-running.gif ~/Dow
 
 | id | 名字 | 状态图片 | 来源 |
 | --- | --- | --- | --- |
-| `klee` | 可莉 / Klee | `pets/klee/klee-running.gif`（16×16，7 帧）· `pets/klee/klee-done.gif`（16×16，4 帧挥手） | [Tenor · Running Klee Pixelated Impact](https://tenor.com/view/running-klee-pixelated-impact-genshin-impact-klee-happy-klee-gif-12623999179863929764)；[Codex Anime Pets · Klee](https://github.com/chenxin-dlut/codex-anime-pets/tree/main/pets/klee) |
+| `klee` | 可莉 / Klee | `pets/klee/klee-running.gif`（16×16，7 帧）· `pets/klee/klee-done.gif`（64×64，8 帧蹦跳「好耶」，以 16×16 显示） | [Tenor · Running Klee Pixelated Impact](https://tenor.com/view/running-klee-pixelated-impact-genshin-impact-klee-happy-klee-gif-12623999179863929764)；官方表情「可莉-好耶」像素化（[mihoyoemoji](https://github.com/zkz098/mihoyoemoji)） |
 
-> 可莉图片是来自 Tenor / Codex Anime Pets 的同人像素表情，版权归原作者与米哈游所有；仅作个人非商业使用。
+> 可莉图片为 Tenor 的同人像素表情及官方表情「可莉-好耶」的像素化改作；版权归原作者与米哈游所有，仅作个人非商业使用，详见 [NOTICE.md](./NOTICE.md)。
 
 ## 安装
 
@@ -114,4 +114,4 @@ node scripts/check.mjs
 
 ## 许可
 
-插件**源代码与文档**采用 [MIT](./LICENSE) © 2026 Kelsonz。可莉像素素材（来自 Tenor / Codex Anime Pets 的同人二创）以及 `icon.svg`、`assets/icon-180.png`、含该素材的截图**不在 MIT 授权范围内**，仅作个人非商业使用；详见 [NOTICE.md](./NOTICE.md)。
+插件**源代码与文档**采用 [MIT](./LICENSE) © 2026 Kelsonz。可莉图像素材（Tenor 的同人像素表情、官方表情「可莉-好耶」的像素化改作）以及 `icon.svg`、`assets/icon-180.png`、含该素材的截图**不在 MIT 授权范围内**，仅作个人非商业使用；详见 [NOTICE.md](./NOTICE.md)。

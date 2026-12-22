@@ -56,9 +56,9 @@ check(packMeta.states?.running === 'klee-running.gif', 'pets/klee/pet.json: expe
 check(packMeta.states?.done === 'klee-done.gif', 'pets/klee/pet.json: expected states.done to be klee-done.gif')
 const runningBytes = readFileSync(resolve(root, 'pets/klee/klee-running.gif'))
 const doneBytes = readFileSync(resolve(root, 'pets/klee/klee-done.gif'))
-for (const [label, bytes] of [['running', runningBytes], ['done', doneBytes]]) {
+for (const [label, bytes, expected] of [['running', runningBytes, 16], ['done', doneBytes, 64]]) {
   check(bytes.subarray(0, 3).toString('ascii') === 'GIF', `pets/klee/klee-${label}.gif: not a GIF`)
-  check(bytes.readUInt16LE(6) === 16 && bytes.readUInt16LE(8) === 16, `pets/klee/klee-${label}.gif: expected 16x16`)
+  check(bytes.readUInt16LE(6) === expected && bytes.readUInt16LE(8) === expected, `pets/klee/klee-${label}.gif: expected ${expected}x${expected}`)
 }
 
 // -------------------------------------------------------------- client half
